@@ -1,0 +1,2088 @@
+{
+  "PP0030_su33": {
+    "model": "PP0030_su33",
+    "aircraft": "Su-33",
+    "plane_id": "su33",
+    "profiles": [
+      {
+        "roman": "I",
+        "label": "Narrative Skin",
+        "source": "Narrative Skin"
+      },
+      {
+        "roman": "II",
+        "label": "Narrative Skin II",
+        "source": "Sotoa Skin",
+        "donor": "002",
+        "id": 30002001
+      },
+      {
+        "roman": "III",
+        "label": "Narrative Skin III",
+        "source": "Special Skin",
+        "donor": "003",
+        "id": 30003001
+      },
+      {
+        "roman": "IV",
+        "label": "Narrative Skin IV",
+        "source": "Shadows Skin",
+        "donor": "004",
+        "id": 30004001
+      }
+    ],
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0030_su33/BP_PlayerPlane_PP0030_su33.BP_PlayerPlane_PP0030_su33_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0030_su33/BP_DisplayPlane_PP0030_su33.BP_DisplayPlane_PP0030_su33_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1030_su33.BP_WOP1030_su33_C"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0030_su33/Model/SK_PP0030_su33.SK_PP0030_su33",
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0030_su33/Materials/051/MI_PP0030_su33_051_Decal.MI_PP0030_su33_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0030_su33/Textures/007/T_PP0030_su33_007q_C.T_PP0030_su33_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0010_e18g": {
+    "aircraft": "EA-18G",
+    "plane_id": "e18g",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 10002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 10003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0010_e18g",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0010_e18g/Model/SK_PP0010_e18g.SK_PP0010_e18g",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0010_e18g/BP_PlayerPlane_PP0010_e18g.BP_PlayerPlane_PP0010_e18g_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0010_e18g/BP_DisplayPlane_PP0010_e18g.BP_DisplayPlane_PP0010_e18g_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1010_e18g.BP_WOP1010_e18g_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0010_e18g/Materials/051/MI_PP0010_e18g_051_Decal.MI_PP0010_e18g_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0010_e18g/Textures/007/T_PP0010_e18g_007q_C.T_PP0010_e18g_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0019_ea36": {
+    "aircraft": "EA-36",
+    "plane_id": "ea36",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 19002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 19003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0019_ea36",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0019_ea36/Model/SK_PP0019_ea36.SK_PP0019_ea36",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0019_ea36/BP_PlayerPlane_PP0019_ea36.BP_PlayerPlane_PP0019_ea36_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0019_ea36/BP_DisplayPlane_PP0019_ea36.BP_DisplayPlane_PP0019_ea36_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1019_ea36.BP_WOP1019_ea36_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0019_ea36/Materials/051/MI_PP0019_ea36_051_Decal.MI_PP0019_ea36_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0019_ea36/Textures/007/T_PP0019_ea36_007q_C.T_PP0019_ea36_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0031_e06b": {
+    "aircraft": "EA-6B",
+    "plane_id": "e06b",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 31002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 31003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "201",
+        "id": 31201001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Gray Wolf Skin"
+      }
+    ],
+    "model": "PP0031_e06b",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0031_e06b/Model/SK_PP0031_e06b.SK_PP0031_e06b",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0031_e06b/BP_PlayerPlane_PP0031_e06b.BP_PlayerPlane_PP0031_e06b_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0031_e06b/BP_DisplayPlane_PP0031_e06b.BP_DisplayPlane_PP0031_e06b_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1031_e06b.BP_WOP1031_e06b_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0031_e06b/Materials/051/MI_PP0031_e06b_051_Decal.MI_PP0031_e06b_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0031_e06b/Textures/007/T_PP0031_e06b_007q_C.T_PP0031_e06b_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0013_a06e": {
+    "aircraft": "A-6E",
+    "plane_id": "a06e",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 13002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 13003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0013_a06e",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0013_a06e/Model/SK_PP0013_a06e.SK_PP0013_a06e",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0013_a06e/BP_PlayerPlane_PP0013_a06e.BP_PlayerPlane_PP0013_a06e_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0013_a06e/BP_DisplayPlane_PP0013_a06e.BP_DisplayPlane_PP0013_a06e_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1013_a06e.BP_WOP1013_a06e_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0013_a06e/Materials/051/MI_PP0013_a06e_051_Decal.MI_PP0013_a06e_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0013_a06e/Textures/007/T_PP0013_a06e_007q_C.T_PP0013_a06e_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0001_a10c": {
+    "aircraft": "A-10C",
+    "plane_id": "a10c",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 1002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 1003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0001_a10c",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0001_a10c/Model/SK_PP0001_a10c.SK_PP0001_a10c",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0001_a10c/BP_PlayerPlane_PP0001_a10c.BP_PlayerPlane_PP0001_a10c_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0001_a10c/BP_DisplayPlane_PP0001_a10c.BP_DisplayPlane_PP0001_a10c_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1001_a10c.BP_WOP1001_a10c_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0001_a10c/Materials/051/MI_PP0001_a10c_051_Decal.MI_PP0001_a10c_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0001_a10c/Textures/007/T_PP0001_a10c_007q_C.T_PP0001_a10c_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0002_f02a": {
+    "aircraft": "F-2A",
+    "plane_id": "f02a",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 2002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 2003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "201",
+        "id": 2201001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Prototype Color Skin"
+      }
+    ],
+    "model": "PP0002_f02a",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0002_f02a/Model/SK_PP0002_f02a.SK_PP0002_f02a",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0002_f02a/BP_PlayerPlane_PP0002_f02a.BP_PlayerPlane_PP0002_f02a_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0002_f02a/BP_DisplayPlane_PP0002_f02a.BP_DisplayPlane_PP0002_f02a_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1002_f02a.BP_WOP1002_f02a_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0002_f02a/Materials/051/MI_PP0002_f02a_051_Decal.MI_PP0002_f02a_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0002_f02a/Textures/007/T_PP0002_f02a_007q_C.T_PP0002_f02a_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0025_f15e": {
+    "aircraft": "F-15E",
+    "plane_id": "f15e",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 25002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 25003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 25004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "protected_tail": {
+      "model": "PP0025_f15e",
+      "slot": "051",
+      "pilot": "Kate",
+      "material": "/Game/Vehicles/Aircraft/PP/PP0025_f15e/Materials/051/MI_PP0025_f15e_051_Decal.MI_PP0025_f15e_051_Decal",
+      "color": "/Game/Vehicles/Aircraft/PP/PP0025_f15e/Textures/007/T_PP0025_f15e_007q_C.T_PP0025_f15e_007q_C",
+      "mark": "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Joker_01.Joker_01"
+    },
+    "model": "PP0025_f15e",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0025_f15e/Model/SK_PP0025_f15e.SK_PP0025_f15e",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0025_f15e/BP_PlayerPlane_PP0025_f15e.BP_PlayerPlane_PP0025_f15e_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0025_f15e/BP_DisplayPlane_PP0025_f15e.BP_DisplayPlane_PP0025_f15e_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1025_f15e.BP_WOP1025_f15e_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0025_f15e/Materials/051/MI_PP0025_f15e_051_Decal.MI_PP0025_f15e_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0025_f15e/Textures/007/T_PP0025_f15e_007q_C.T_PP0025_f15e_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0015_su25": {
+    "aircraft": "Su-25SM",
+    "plane_id": "su25",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 15002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 15003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "201",
+        "id": 15201001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Sea Hunter Skin"
+      }
+    ],
+    "model": "PP0015_su25",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0015_su25/Model/SK_PP0015_su25.SK_PP0015_su25",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0015_su25/BP_PlayerPlane_PP0015_su25.BP_PlayerPlane_PP0015_su25_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0015_su25/BP_DisplayPlane_PP0015_su25.BP_DisplayPlane_PP0015_su25_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1015_su25.BP_WOP1015_su25_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0015_su25/Materials/051/MI_PP0015_su25_051_Decal.MI_PP0015_su25_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0015_su25/Textures/007/T_PP0015_su25_007q_C.T_PP0015_su25_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0009_su34": {
+    "aircraft": "Su-34",
+    "plane_id": "su34",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 9002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 9003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0009_su34",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0009_su34/Model/SK_PP0009_su34.SK_PP0009_su34",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0009_su34/BP_PlayerPlane_PP0009_su34.BP_PlayerPlane_PP0009_su34_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0009_su34/BP_DisplayPlane_PP0009_su34.BP_DisplayPlane_PP0009_su34_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1009_su34.BP_WOP1009_su34_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0009_su34/Materials/051/MI_PP0009_su34_051_Decal.MI_PP0009_su34_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0009_su34/Textures/007/T_PP0009_su34_007q_C.T_PP0009_su34_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0007_f18c": {
+    "aircraft": "F/A-18C",
+    "plane_id": "f18c",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 7002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 7003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0007_f18c",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0007_f18c/Model/SK_PP0007_f18c.SK_PP0007_f18c",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0007_f18c/BP_PlayerPlane_PP0007_f18c.BP_PlayerPlane_PP0007_f18c_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0007_f18c/BP_DisplayPlane_PP0007_f18c.BP_DisplayPlane_PP0007_f18c_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1007_f18c.BP_WOP1007_f18c_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0007_f18c/Materials/051/MI_PP0007_f18c_051_Decal.MI_PP0007_f18c_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0007_f18c/Textures/007/T_PP0007_f18c_007q_C.T_PP0007_f18c_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0032_f18e": {
+    "aircraft": "F/A-18E",
+    "plane_id": "f18e",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 32002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 32003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "202",
+        "id": 32202001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Blue Camo Skin"
+      }
+    ],
+    "model": "PP0032_f18e",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0032_f18e/Model/SK_PP0032_f18e.SK_PP0032_f18e",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0032_f18e/BP_PlayerPlane_PP0032_f18e.BP_PlayerPlane_PP0032_f18e_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0032_f18e/BP_DisplayPlane_PP0032_f18e.BP_DisplayPlane_PP0032_f18e_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1032_f18e.BP_WOP1032_f18e_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0032_f18e/Materials/051/MI_PP0032_f18e_051_Decal.MI_PP0032_f18e_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0032_f18e/Textures/007/T_PP0032_f18e_007q_C.T_PP0032_f18e_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0024_f18f": {
+    "aircraft": "F/A-18F",
+    "plane_id": "f18f",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 24002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 24003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0024_f18f",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0024_f18f/Model/SK_PP0024_f18f.SK_PP0024_f18f",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0024_f18f/BP_PlayerPlane_PP0024_f18f.BP_PlayerPlane_PP0024_f18f_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0024_f18f/BP_DisplayPlane_PP0024_f18f.BP_DisplayPlane_PP0024_f18f_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1024_f18f.BP_WOP1024_f18f_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0024_f18f/Materials/051/MI_PP0024_f18f_051_Decal.MI_PP0024_f18f_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0024_f18f/Textures/007/T_PP0024_f18f_007q_C.T_PP0024_f18f_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0008_j39e": {
+    "aircraft": "Gripen E",
+    "plane_id": "j39e",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 8002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 8003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 8004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "model": "PP0008_j39e",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0008_j39e/Model/SK_PP0008_j39e.SK_PP0008_j39e",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0008_j39e/BP_PlayerPlane_PP0008_j39e.BP_PlayerPlane_PP0008_j39e_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0008_j39e/BP_DisplayPlane_PP0008_j39e.BP_DisplayPlane_PP0008_j39e_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1008_j39e.BP_WOP1008_j39e_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0008_j39e/Materials/051/MI_PP0008_j39e_051_Decal.MI_PP0008_j39e_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0008_j39e/Textures/007/T_PP0008_j39e_007q_C.T_PP0008_j39e_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0017_mr2k": {
+    "aircraft": "Mirage 2000-5",
+    "plane_id": "mr2k",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 17002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 17003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 17004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      },
+      {
+        "donor": "201",
+        "id": 17201001,
+        "label": "Narrative Skin V",
+        "roman": "V",
+        "source": "Experimental Skin"
+      }
+    ],
+    "model": "PP0017_mr2k",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0017_mr2k/Model/SK_PP0017_mr2k.SK_PP0017_mr2k",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0017_mr2k/BP_PlayerPlane_PP0017_mr2k.BP_PlayerPlane_PP0017_mr2k_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0017_mr2k/BP_DisplayPlane_PP0017_mr2k.BP_DisplayPlane_PP0017_mr2k_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1017_mr2k.BP_WOP1017_mr2k_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0017_mr2k/Materials/051/MI_PP0017_mr2k_051_Decal.MI_PP0017_mr2k_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0017_mr2k/Textures/007/T_PP0017_mr2k_007q_C.T_PP0017_mr2k_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0014_rflm": {
+    "aircraft": "Rafale M",
+    "plane_id": "rflm",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 14002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 14003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0014_rflm",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0014_rflm/Model/SK_PP0014_rflm.SK_PP0014_rflm",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0014_rflm/BP_PlayerPlane_PP0014_rflm.BP_PlayerPlane_PP0014_rflm_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0014_rflm/BP_DisplayPlane_PP0014_rflm.BP_DisplayPlane_PP0014_rflm_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1014_rflm.BP_WOP1014_rflm_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0014_rflm/Materials/051/MI_PP0014_rflm_051_Decal.MI_PP0014_rflm_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0014_rflm/Textures/007/T_PP0014_rflm_007q_C.T_PP0014_rflm_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0028_su35": {
+    "aircraft": "Su-35S",
+    "plane_id": "su35",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 28002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 28003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "202",
+        "id": 28202001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Arctic Splinter Camo Skin"
+      }
+    ],
+    "model": "PP0028_su35",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0028_su35/Model/SK_PP0028_su35.SK_PP0028_su35",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0028_su35/BP_PlayerPlane_PP0028_su35.BP_PlayerPlane_PP0028_su35_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0028_su35/BP_DisplayPlane_PP0028_su35.BP_DisplayPlane_PP0028_su35_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1028_su35.BP_WOP1028_su35_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0028_su35/Materials/051/MI_PP0028_su35_051_Decal.MI_PP0028_su35_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0028_su35/Textures/007/T_PP0028_su35_007q_C.T_PP0028_su35_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0026_su47": {
+    "aircraft": "Su-47",
+    "plane_id": "su47",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 26002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 26003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 26004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      },
+      {
+        "donor": "202",
+        "id": 26202001,
+        "label": "Narrative Skin V",
+        "roman": "V",
+        "source": "Splinter Camo Skin"
+      }
+    ],
+    "model": "PP0026_su47",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0026_su47/Model/SK_PP0026_su47.SK_PP0026_su47",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0026_su47/BP_PlayerPlane_PP0026_su47.BP_PlayerPlane_PP0026_su47_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0026_su47/BP_DisplayPlane_PP0026_su47.BP_DisplayPlane_PP0026_su47_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1026_su47.BP_WOP1026_su47_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0026_su47/Materials/051/MI_PP0026_su47_051_Decal.MI_PP0026_su47_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0026_su47/Textures/007/T_PP0026_su47_007q_C.T_PP0026_su47_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0038_adfx02": {
+    "aircraft": "ADFX-02 -PIX-",
+    "plane_id": "adfx02",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 138002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "101",
+        "id": 138101001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "I3 Skin"
+      }
+    ],
+    "identity": {
+      "classes": {
+        "player": "BP_PlayerPlane_PP0038_adfx02_L001",
+        "display": "BP_DisplayPlane_PP0038_adfx02_L001",
+        "wing": "BP_WOP1038_adfx02_L001"
+      },
+      "by_id": {
+        "138001001": "adfx02",
+        "138002001": "adfx02",
+        "138003001": "adfx02",
+        "138007001": "adfx02",
+        "138010001": "adfx02",
+        "138012001": "adfx02",
+        "138013001": "adfx02",
+        "138014001": "adfx02",
+        "138015001": "adfx02",
+        "138021001": "adfx02",
+        "138025001": "adfx02",
+        "138031001": "adfx02",
+        "138035001": "adfx02",
+        "138041001": "adfx02",
+        "138045001": "adfx02",
+        "138051001": "adfx02",
+        "138055001": "adfx02",
+        "138101001": "adfx02",
+        "138112001": "adfx02",
+        "138113001": "adfx02",
+        "138114001": "adfx02",
+        "138117001": "adfx02",
+        "138121001": "adfx02",
+        "138123001": "adfx02",
+        "138126001": "adfx02",
+        "138127001": "adfx02",
+        "138130001": "adfx02",
+        "138131001": "adfx02",
+        "138135001": "adfx02",
+        "138137001": "adfx02",
+        "138301001": "PP0038_adfx02_L001",
+        "138302001": "PP0038_adfx02_L001",
+        "138401001": "adfx02",
+        "138402001": "adfx02",
+        "138403001": "adfx02"
+      },
+      "blueprint_id": "PP0038_adfx02_L001"
+    },
+    "model": "PP0038_adfx02",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0038_adfx02/Model/SK_PP0038_adfx02.SK_PP0038_adfx02",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0038_adfx02_L001/BP_PlayerPlane_PP0038_adfx02_L001.BP_PlayerPlane_PP0038_adfx02_L001_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0038_adfx02_L001/BP_DisplayPlane_PP0038_adfx02_L001.BP_DisplayPlane_PP0038_adfx02_L001_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1038_adfx02_L001.BP_WOP1038_adfx02_L001_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0038_adfx02/Materials/051/MI_PP0038_adfx02_051_Decal.MI_PP0038_adfx02_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0038_adfx02/Textures/007/T_PP0038_adfx02_007q_C.T_PP0038_adfx02_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0016_x40a": {
+    "aircraft": "X-40",
+    "plane_id": "x40a",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 16002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 16003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0016_x40a",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0016_x40a/Model/SK_PP0016_x40a.SK_PP0016_x40a",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0016_x40a/BP_PlayerPlane_PP0016_x40a.BP_PlayerPlane_PP0016_x40a_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0016_x40a/BP_DisplayPlane_PP0016_x40a.BP_DisplayPlane_PP0016_x40a_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1016_x40a.BP_WOP1016_x40a_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0016_x40a/Materials/051/MI_PP0016_x40a_051_Decal.MI_PP0016_x40a_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0016_x40a/Textures/007/T_PP0016_x40a_007q_C.T_PP0016_x40a_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0003_f04e": {
+    "aircraft": "F-4E",
+    "plane_id": "f04e",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 3002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 3003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "story_category": {
+      "model": "PP0003_f04e",
+      "pilot": "Kate",
+      "stage": "Narrative_05",
+      "slot": "055",
+      "id": 3055001,
+      "material": "/Game/Vehicles/Aircraft/PP/PP0003_f04e/Materials/055/MI_PP0003_f04e_055_Decal.MI_PP0003_f04e_055_Decal",
+      "category": 0
+    },
+    "model": "PP0003_f04e",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0003_f04e/Model/SK_PP0003_f04e.SK_PP0003_f04e",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0003_f04e/BP_PlayerPlane_PP0003_f04e.BP_PlayerPlane_PP0003_f04e_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0003_f04e/BP_DisplayPlane_PP0003_f04e.BP_DisplayPlane_PP0003_f04e_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1003_f04e.BP_WOP1003_f04e_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0003_f04e/Materials/051/MI_PP0003_f04e_051_Decal.MI_PP0003_f04e_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0003_f04e/Textures/007/T_PP0003_f04e_007q_C.T_PP0003_f04e_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0006_f35c": {
+    "aircraft": "F-35C",
+    "plane_id": "f35c",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 6002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 6003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "202",
+        "id": 6202001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Tiger Stripes Skin"
+      }
+    ],
+    "protected_tail": {
+      "model": "PP0006_f35c",
+      "pilot": "Kate",
+      "slot": "051",
+      "material": "/Game/Vehicles/Aircraft/PP/PP0006_f35c/Materials/051/MI_PP0006_f35c_051_Decal.MI_PP0006_f35c_051_Decal",
+      "color": "/Game/Vehicles/Aircraft/PP/PP0006_f35c/Textures/007/T_PP0006_f35c_007q_C.T_PP0006_f35c_007q_C",
+      "mark": "/Game/Vehicles/Aircraft/Common/Emblem/Other/Default_000_D.Default_000_D"
+    },
+    "model": "PP0006_f35c",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0006_f35c/Model/SK_PP0006_f35c.SK_PP0006_f35c",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0006_f35c/BP_PlayerPlane_PP0006_f35c.BP_PlayerPlane_PP0006_f35c_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0006_f35c/BP_DisplayPlane_PP0006_f35c.BP_DisplayPlane_PP0006_f35c_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1006_f35c.BP_WOP1006_f35c_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0006_f35c/Materials/051/MI_PP0006_f35c_051_Decal.MI_PP0006_f35c_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0006_f35c/Textures/007/T_PP0006_f35c_007q_C.T_PP0006_f35c_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0034_f14a": {
+    "aircraft": "F-14A",
+    "plane_id": "PP0034_f14a",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 34002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 34003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "exact_story": {
+      "model": "PP0034_f14a",
+      "rows": {
+        "035": [
+          34035001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/035/MI_PP0034_f14a_035_Decal.MI_PP0034_f14a_035_Decal"
+        ],
+        "045": [
+          34045001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/045/MI_PP0034_f14a_045_Decal.MI_PP0034_f14a_045_Decal"
+        ],
+        "055": [
+          34055001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/055/MI_PP0034_f14a_055_Decal.MI_PP0034_f14a_055_Decal"
+        ],
+        "021": [
+          34021001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/021/MI_PP0034_f14a_021_Decal.MI_PP0034_f14a_021_Decal"
+        ],
+        "014": [
+          34014001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/014/MI_PP0034_f14a_014_Decal.MI_PP0034_f14a_014_Decal"
+        ],
+        "041": [
+          34041001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/041/MI_PP0034_f14a_041_Decal.MI_PP0034_f14a_041_Decal"
+        ],
+        "012": [
+          34012001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/012/MI_PP0034_f14a_012_Decal.MI_PP0034_f14a_012_Decal"
+        ],
+        "051": [
+          34051001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/051/MI_PP0034_f14a_051_Decal.MI_PP0034_f14a_051_Decal"
+        ],
+        "013": [
+          34013001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/013/MI_PP0034_f14a_013_Decal.MI_PP0034_f14a_013_Decal"
+        ],
+        "031": [
+          34031001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/031/MI_PP0034_f14a_031_Decal.MI_PP0034_f14a_031_Decal"
+        ],
+        "025": [
+          34025001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/025/MI_PP0034_f14a_025_Decal.MI_PP0034_f14a_025_Decal"
+        ],
+        "015": [
+          34015001,
+          "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/015/MI_PP0034_f14a_015_Decal.MI_PP0034_f14a_015_Decal"
+        ]
+      }
+    },
+    "model": "PP0034_f14a",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Model/SK_PP0034_f14a.SK_PP0034_f14a",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0034_f14a/BP_PlayerPlane_PP0034_f14a.BP_PlayerPlane_PP0034_f14a_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0034_f14a/BP_DisplayPlane_PP0034_f14a.BP_DisplayPlane_PP0034_f14a_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1034_f14a.BP_WOP1034_f14a_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Materials/051/MI_PP0034_f14a_051_Decal.MI_PP0034_f14a_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0034_f14a/Textures/007/T_PP0034_f14a_007q_C.T_PP0034_f14a_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0023_f14d": {
+    "aircraft": "F-14D",
+    "plane_id": "f14d",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 23002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 23003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 23004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "model": "PP0023_f14d",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0023_f14d/Model/SK_PP0023_f14d.SK_PP0023_f14d",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0023_f14d/BP_PlayerPlane_PP0023_f14d.BP_PlayerPlane_PP0023_f14d_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0023_f14d/BP_DisplayPlane_PP0023_f14d.BP_DisplayPlane_PP0023_f14d_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1023_f14d.BP_WOP1023_f14d_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0023_f14d/Materials/051/MI_PP0023_f14d_051_Decal.MI_PP0023_f14d_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0023_f14d/Textures/007/T_PP0023_f14d_007q_C.T_PP0023_f14d_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0004_f15c": {
+    "aircraft": "F-15C",
+    "plane_id": "f15c",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 4002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 4003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0004_f15c",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0004_f15c/Model/SK_PP0004_f15c.SK_PP0004_f15c",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0004_f15c/BP_PlayerPlane_PP0004_f15c.BP_PlayerPlane_PP0004_f15c_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0004_f15c/BP_DisplayPlane_PP0004_f15c.BP_DisplayPlane_PP0004_f15c_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1004_f15c.BP_WOP1004_f15c_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0004_f15c/Materials/051/MI_PP0004_f15c_051_Decal.MI_PP0004_f15c_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0004_f15c/Textures/007/T_PP0004_f15c_007q_C.T_PP0004_f15c_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0012_f15j": {
+    "aircraft": "F-15J",
+    "plane_id": "f15j",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 12002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 12003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0012_f15j",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0012_f15j/Model/SK_PP0012_f15j.SK_PP0012_f15j",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0012_f15j/BP_PlayerPlane_PP0012_f15j.BP_PlayerPlane_PP0012_f15j_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0012_f15j/BP_DisplayPlane_PP0012_f15j.BP_DisplayPlane_PP0012_f15j_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1012_f15j.BP_WOP1012_f15j_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0012_f15j/Materials/051/MI_PP0012_f15j_051_Decal.MI_PP0012_f15j_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0012_f15j/Textures/007/T_PP0012_f15j_007q_C.T_PP0012_f15j_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0022_f16c": {
+    "aircraft": "F-16C",
+    "plane_id": "f16c",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 22002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 22003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 22004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "model": "PP0022_f16c",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0022_f16c/Model/SK_PP0022_f16c.SK_PP0022_f16c",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0022_f16c/BP_PlayerPlane_PP0022_f16c.BP_PlayerPlane_PP0022_f16c_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0022_f16c/BP_DisplayPlane_PP0022_f16c.BP_DisplayPlane_PP0022_f16c_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1022_f16c.BP_WOP1022_f16c_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0022_f16c/Materials/051/MI_PP0022_f16c_051_Decal.MI_PP0022_f16c_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0022_f16c/Textures/007/T_PP0022_f16c_007q_C.T_PP0022_f16c_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0005_f22a": {
+    "aircraft": "F-22A",
+    "plane_id": "f22a",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 5002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 5003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 5004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      },
+      {
+        "donor": "201",
+        "id": 5201001,
+        "label": "Narrative Skin V",
+        "roman": "V",
+        "source": "Chrome Skin"
+      }
+    ],
+    "model": "PP0005_f22a",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0005_f22a/Model/SK_PP0005_f22a.SK_PP0005_f22a",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0005_f22a/BP_PlayerPlane_PP0005_f22a.BP_PlayerPlane_PP0005_f22a_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0005_f22a/BP_DisplayPlane_PP0005_f22a.BP_DisplayPlane_PP0005_f22a_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1005_f22a.BP_WOP1005_f22a_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0005_f22a/Materials/051/MI_PP0005_f22a_051_Decal.MI_PP0005_f22a_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0005_f22a/Textures/007/T_PP0005_f22a_007q_C.T_PP0005_f22a_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0011_typn": {
+    "aircraft": "Typhoon",
+    "plane_id": "typn",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 11002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 11003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 11004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "model": "PP0011_typn",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0011_typn/Model/SK_PP0011_typn.SK_PP0011_typn",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0011_typn/BP_PlayerPlane_PP0011_typn.BP_PlayerPlane_PP0011_typn_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0011_typn/BP_DisplayPlane_PP0011_typn.BP_DisplayPlane_PP0011_typn_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1011_typn.BP_WOP1011_typn_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0011_typn/Materials/051/MI_PP0011_typn_051_Decal.MI_PP0011_typn_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0011_typn/Textures/007/T_PP0011_typn_007q_C.T_PP0011_typn_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0027_m21b": {
+    "aircraft": "MiG-21bis",
+    "plane_id": "m21b",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 27002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 27003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "202",
+        "id": 27202001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Red Jet Skin"
+      }
+    ],
+    "model": "PP0027_m21b",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0027_m21b/Model/SK_PP0027_m21b.SK_PP0027_m21b",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0027_m21b/BP_PlayerPlane_PP0027_m21b.BP_PlayerPlane_PP0027_m21b_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0027_m21b/BP_DisplayPlane_PP0027_m21b.BP_DisplayPlane_PP0027_m21b_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1027_m21b.BP_WOP1027_m21b_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0027_m21b/Materials/051/MI_PP0027_m21b_051_Decal.MI_PP0027_m21b_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0027_m21b/Textures/007/T_PP0027_m21b_007q_C.T_PP0027_m21b_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0020_m29a": {
+    "aircraft": "MiG-29A",
+    "plane_id": "m29a",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 20002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 20003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 20004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      },
+      {
+        "donor": "202",
+        "id": 20202001,
+        "label": "Narrative Skin V",
+        "roman": "V",
+        "source": "Yellow Rider Skin"
+      }
+    ],
+    "model": "PP0020_m29a",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0020_m29a/Model/SK_PP0020_m29a.SK_PP0020_m29a",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0020_m29a/BP_PlayerPlane_PP0020_m29a.BP_PlayerPlane_PP0020_m29a_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0020_m29a/BP_DisplayPlane_PP0020_m29a.BP_DisplayPlane_PP0020_m29a_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1020_m29a.BP_WOP1020_m29a_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0020_m29a/Materials/051/MI_PP0020_m29a_051_Decal.MI_PP0020_m29a_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0020_m29a/Textures/007/T_PP0020_m29a_007q_C.T_PP0020_m29a_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0029_m31b": {
+    "aircraft": "MiG-31B",
+    "plane_id": "m31b",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 29002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 29003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 29004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "model": "PP0029_m31b",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0029_m31b/Model/SK_PP0029_m31b.SK_PP0029_m31b",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0029_m31b/BP_PlayerPlane_PP0029_m31b.BP_PlayerPlane_PP0029_m31b_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0029_m31b/BP_DisplayPlane_PP0029_m31b.BP_DisplayPlane_PP0029_m31b_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1029_m31b.BP_WOP1029_m31b_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0029_m31b/Materials/051/MI_PP0029_m31b_051_Decal.MI_PP0029_m31b_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0029_m31b/Textures/007/T_PP0029_m31b_007q_C.T_PP0029_m31b_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0037_su30sm_L001": {
+    "aircraft": "Su-30SM -MHY-",
+    "plane_id": "PP0037_su30sm_L001",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 137002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "101",
+        "id": 137101001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "I3 Skin"
+      }
+    ],
+    "identity": {
+      "classes": {
+        "player": "BP_PlayerPlane_PP0037_su30sm_L001",
+        "display": "BP_DisplayPlane_PP0037_su30sm_L001",
+        "wing": "BP_WOP1037_su30sm_L001"
+      },
+      "by_id": {
+        "137001001": "PP0037_su30sm_L001",
+        "137002001": "PP0037_su30sm_L001",
+        "137003001": "PP0037_su30sm_L001",
+        "137007001": "PP0037_su30sm_L001",
+        "137010001": "PP0037_su30sm_L001",
+        "137012001": "PP0037_su30sm_L001",
+        "137013001": "PP0037_su30sm_L001",
+        "137014001": "PP0037_su30sm_L001",
+        "137015001": "PP0037_su30sm_L001",
+        "137021001": "PP0037_su30sm_L001",
+        "137025001": "PP0037_su30sm_L001",
+        "137031001": "PP0037_su30sm_L001",
+        "137035001": "PP0037_su30sm_L001",
+        "137041001": "PP0037_su30sm_L001",
+        "137045001": "PP0037_su30sm_L001",
+        "137051001": "PP0037_su30sm_L001",
+        "137055001": "PP0037_su30sm_L001",
+        "137101001": "PP0037_su30sm_L001",
+        "137112001": "PP0037_su30sm_L001",
+        "137113001": "PP0037_su30sm_L001",
+        "137114001": "PP0037_su30sm_L001",
+        "137117001": "PP0037_su30sm_L001",
+        "137121001": "PP0037_su30sm_L001",
+        "137123001": "PP0037_su30sm_L001",
+        "137126001": "PP0037_su30sm_L001",
+        "137127001": "PP0037_su30sm_L001",
+        "137130001": "PP0037_su30sm_L001",
+        "137131001": "PP0037_su30sm_L001",
+        "137135001": "PP0037_su30sm_L001",
+        "137137001": "PP0037_su30sm_L001",
+        "137301001": "PP0037_su30sm_L001",
+        "137401001": "PP0037_su30sm_L001",
+        "137402001": "PP0037_su30sm_L001",
+        "137403001": "PP0037_su30sm_L001"
+      },
+      "blueprint_id": "PP0037_su30sm_L001"
+    },
+    "model": "PP0037_su30sm_L001",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0037_su30sm_L001/Model/SK_PP0037_su30sm_L001.SK_PP0037_su30sm_L001",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0037_su30sm_L001/BP_PlayerPlane_PP0037_su30sm_L001.BP_PlayerPlane_PP0037_su30sm_L001_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0037_su30sm_L001/BP_DisplayPlane_PP0037_su30sm_L001.BP_DisplayPlane_PP0037_su30sm_L001_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1037_su30sm_L001.BP_WOP1037_su30sm_L001_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0037_su30sm_L001/Materials/051/MI_PP0037_su30sm_L001_051_Decal.MI_PP0037_su30sm_L001_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0037_su30sm_L001/Textures/007/T_PP0037_su30sm_L001_007q_C.T_PP0037_su30sm_L001_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0021_su57": {
+    "aircraft": "Su-57",
+    "plane_id": "su57",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 21002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 21003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "004",
+        "id": 21004001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
+        "source": "Shadows Skin"
+      }
+    ],
+    "protected_tail": {
+      "model": "PP0021_su57",
+      "slot": "051",
+      "pilot": "Kate",
+      "material": "/Game/Vehicles/Aircraft/PP/PP0021_su57/Materials/051/MI_PP0021_su57_051_Decal.MI_PP0021_su57_051_Decal",
+      "color": "/Game/Vehicles/Aircraft/PP/PP0021_su57/Textures/007/T_PP0021_su57_007q_C1.T_PP0021_su57_007q_C1",
+      "mark": "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01"
+    },
+    "model": "PP0021_su57",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0021_su57/Model/SK_PP0021_su57.SK_PP0021_su57",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0021_su57/BP_PlayerPlane_PP0021_su57.BP_PlayerPlane_PP0021_su57_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0021_su57/BP_DisplayPlane_PP0021_su57.BP_DisplayPlane_PP0021_su57_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1021_su57.BP_WOP1021_su57_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0021_su57/Materials/051/MI_PP0021_su57_051_Decal.MI_PP0021_su57_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0021_su57/Textures/007/T_PP0021_su57_007q_C1.T_PP0021_su57_007q_C1": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  },
+  "PP0018_fa36": {
+    "aircraft": "FA-36",
+    "plane_id": "fa36",
+    "profiles": [
+      {
+        "label": "Narrative Skin",
+        "roman": "I",
+        "source": "Narrative Skin"
+      },
+      {
+        "donor": "002",
+        "id": 18002001,
+        "label": "Narrative Skin II",
+        "roman": "II",
+        "source": "Sotoa Skin"
+      },
+      {
+        "donor": "003",
+        "id": 18003001,
+        "label": "Narrative Skin III",
+        "roman": "III",
+        "source": "Special Skin"
+      }
+    ],
+    "model": "PP0018_fa36",
+    "roles": {
+      "Player": "player",
+      "Baxter": "wing",
+      "Tasha": "wing",
+      "Coster": "wing",
+      "Kate": "wing"
+    },
+    "body": "/Game/Vehicles/Aircraft/PP/PP0018_fa36/Model/SK_PP0018_fa36.SK_PP0018_fa36",
+    "actor": {
+      "player": "/Game/Blueprints/Vehicle/Player/Plane/PP0018_fa36/BP_PlayerPlane_PP0018_fa36.BP_PlayerPlane_PP0018_fa36_C",
+      "display": "/Game/Blueprints/Vehicle/Player/Plane/PP0018_fa36/BP_DisplayPlane_PP0018_fa36.BP_DisplayPlane_PP0018_fa36_C",
+      "wing": "/Game/Blueprints/Vehicle/AI/Wingman/BP_WOP1018_fa36.BP_WOP1018_fa36_C"
+    },
+    "protected": {
+      "materials": {
+        "/Game/Vehicles/Aircraft/PP/PP0018_fa36/Materials/051/MI_PP0018_fa36_051_Decal.MI_PP0018_fa36_051_Decal": "queen_material_051"
+      },
+      "colors": {
+        "/Game/Vehicles/Aircraft/PP/PP0018_fa36/Textures/007/T_PP0018_fa36_007q_C.T_PP0018_fa36_007q_C": "queen_color_007q"
+      },
+      "marks": {
+        "/Game/Vehicles/Aircraft/Common/Emblem/FCU/Queen_01.Queen_01": "queen_emblem"
+      }
+    }
+  }
+}

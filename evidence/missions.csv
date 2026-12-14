@@ -1,0 +1,33 @@
+﻿row,MissionID,LevelStringID,ActivityID,NarrativeSkinID,stage_export_pos,MissionNameID,row_export_pos,first_wingman_export_pos,WingmanType1,ForceSelectedPlaneID1,ForceSelectedSkinID1,WingmanType2,ForceSelectedPlaneID2,ForceSelectedSkinID2,WingmanType3,ForceSelectedPlaneID3,ForceSelectedSkinID3,Kate_DA_candidate
+Mission001,1,Mission 001,cp_ms001,2,1349,Missiontitle_Name_ms01,1216,2670,Baxter,-1,-1,Tasha,-1,-1,Coster,32010,-1,
+Mission002,2,Mission 002,cp_ms002,2,3093,Missiontitle_Name_ms02,2947,4715,Baxter,7010,7021001,Tasha,7010,7031001,Coster,7010,7041001,
+Mission003,3,Mission 003,cp_ms003,2,5450,Missiontitle_Name_ms03,5304,7051,Baxter,7010,7021001,Tasha,7010,7031001,Coster,7010,7041001,
+Mission004,4,Mission 004,cp_ms004,2,7601,Missiontitle_Name_ms04,7455,9481,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission005,5,Mission 005,cp_ms005,2,10830,Missiontitle_Name_ms05,10685,12277,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission006,6,Mission 006,cp_ms006,2,12905,Missiontitle_Name_ms06,12760,14355,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission007,7,Mission 007,cp_ms007,2,14944,Missiontitle_Name_ms07,14799,16446,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission008,8,Mission 008,cp_ms008,2,16996,Missiontitle_Name_ms08,16851,18445,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission009,9,Mission 009,cp_ms009,2,19056,Missiontitle_Name_ms09,18911,20540,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission010,10,Mission 010,cp_ms010,2,21103,Missiontitle_Name_ms10,20958,22701,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission011,11,Mission 011,cp_ms011,2,23840,Missiontitle_Name_ms11,23694,25380,Baxter,-1,-1,None,7010,7031001,Coster,-1,-1,
+Mission012,12,Mission 012,cp_ms012,2,26040,Missiontitle_Name_ms12,25894,27540,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission013,13,Mission 013,cp_ms013,2,28291,Missiontitle_Name_ms13,28145,29837,Baxter,-1,-1,None,-1,-1,None,-1,-1,
+Mission014,14,Mission 014,cp_ms014,2,30446,Missiontitle_Name_ms14,30301,31987,Baxter,-1,-1,None,-1,-1,None,-1,-1,
+Mission015,15,Mission 015,cp_ms015,2,32516,Missiontitle_Name_ms15,32392,33888,None,-1,-1,None,7010,7031001,None,7010,7041001,
+Mission016,16,Mission 016,cp_ms016,3,34890,Missiontitle_Name_ms16,34745,36521,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission017,17,Mission 017,cp_ms017,3,37150,Missiontitle_Name_ms17,37005,38726,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission018,18,Mission 018,cp_ms018,3,39213,Missiontitle_Name_ms18,39068,40752,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission019,19,Mission 019,cp_ms019,3,41315,Missiontitle_Name_ms19,41170,42967,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission020,20,Mission 020,cp_ms020,3,43530,Missiontitle_Name_ms20_2,43385,45346,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission021,21,Mission 021,cp_ms021,3,46622,Missiontitle_Name_ms21,46477,48143,None,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission022,22,Mission 022,cp_ms022,4,48754,Missiontitle_Name_ms22,48609,50242,None,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission023,23,Mission 023,cp_ms023,4,50840,Missiontitle_Name_ms23,50695,52540,Kate,-1,-1,Tasha,-1,-1,Coster,-1,-1,051
+Mission024,24,Mission 024,cp_ms024,4,53164,Missiontitle_Name_ms24,53019,54650,Kate,-1,-1,Tasha,-1,-1,Coster,-1,-1,051
+Mission025_1,25,Mission 025 1,cp_ms025_1,4,55204,Missiontitle_Name_ms25_Day1,55055,56782,Kate,-1,-1,Tasha,-1,-1,Coster,-1,-1,051
+Mission025_2,26,Mission 025 2,cp_ms025_2,4,57336,Missiontitle_Name_ms25_Day2,57187,59033,Kate,-1,-1,Tasha,-1,-1,Coster,-1,-1,051
+Mission026,27,Mission 026,cp_ms026,5,60191,Missiontitle_Name_ms26,60045,61921,Baxter,-1,-1,Tasha,-1,-1,Coster,-1,-1,
+Mission027,28,Mission 027,cp_ms027,5,62675,Missiontitle_Name_ms27,62530,64347,Coster,-1,-1,Tasha,-1,-1,None,-1,-1,
+Mission028,29,Mission 028,cp_ms028,5,64915,Missiontitle_Name_ms28,64770,66617,Coster,-1,-1,Tasha,-1,-1,None,14010,14055001,
+Mission029,30,Mission 029,cp_ms029,5,67206,Missiontitle_Name_ms29,67061,68761,Coster,-1,-1,Tasha,-1,-1,Kate,-1,-1,055
+Mission030,31,Mission 030,cp_ms030,5,69341,Missiontitle_Name_ms30,69196,71063,Coster,-1,-1,Tasha,-1,-1,Kate,-1,-1,055
+Mission028_Minigame,2999,Mission 028,,5,95367,Missiontitle_Name_ms28,95253,96085,None,-1,-1,None,-1,-1,None,-1,-1,

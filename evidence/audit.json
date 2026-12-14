@@ -1,0 +1,25 @@
+{
+  "stock_tocs": {
+    "global.utoc": {
+      "sha256": "692a7c735960f0a68b8a775c692d4ecc33dc78dd3326c48268e22f9ad16c8e54"
+    },
+    "pakchunk0-Windows.utoc": {
+      "sha256": "4061541a2043f28553f8377580ef14f2001f4770dcdd3d4cd159b3d5d08d7713"
+    },
+    "pakchunk0optional-Windows.utoc": {
+      "sha256": "bb79b8726c7472842ca6098335e10a7a31311ef706aef323ab4ba9dd53924db6"
+    },
+    "pakchunk10-Windows.utoc": {
+      "sha256": "d47730010d28629761af68384bc705e92471a17f568921d2a44dcf856f7dc4df"
+    },
+    "pakchunk10optional-Windows.utoc": {
+      "sha256": "3c191da37d86ffd2e83b37bed9ad3318fb110d699fb069b78e901851add50af0"
+    },
+    "pakchunk20-Windows.utoc": {
+      "sha256": "3455b6af127df410fe8b7bc0429991afc70870ae9cd60ce5db46f55a825ed041"
+    },
+    "pakchunk20optional-Windows.utoc": {
+      "sha256": "b58e61c7c4108222c09db4cf6fbf5d4efd420b498802a359a5c924c616f770d5"
+    }
+  }
+}

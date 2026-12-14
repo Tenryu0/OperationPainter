@@ -1,0 +1,1049 @@
+{
+  "models": {
+    "PP0001_a10c": {
+      "aircraft": "A-10C",
+      "plane_id": "a10c",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 1002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 1003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0002_f02a": {
+      "aircraft": "F-2A",
+      "plane_id": "f02a",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 2002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 2003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "201",
+          "id": 2201001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Prototype Color Skin"
+        }
+      ]
+    },
+    "PP0003_f04e": {
+      "aircraft": "F-4E",
+      "plane_id": "f04e",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 3002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 3003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0004_f15c": {
+      "aircraft": "F-15C",
+      "plane_id": "f15c",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 4002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 4003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0005_f22a": {
+      "aircraft": "F-22A",
+      "plane_id": "f22a",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 5002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 5003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 5004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        },
+        {
+          "donor": "201",
+          "id": 5201001,
+          "label": "Narrative Skin V",
+          "roman": "V",
+          "source": "Chrome Skin"
+        }
+      ]
+    },
+    "PP0006_f35c": {
+      "aircraft": "F-35C",
+      "plane_id": "f35c",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 6002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 6003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "202",
+          "id": 6202001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Tiger Stripes Skin"
+        }
+      ]
+    },
+    "PP0007_f18c": {
+      "aircraft": "F/A-18C",
+      "plane_id": "f18c",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 7002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 7003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0008_j39e": {
+      "aircraft": "Gripen E",
+      "plane_id": "j39e",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 8002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 8003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 8004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0009_su34": {
+      "aircraft": "Su-34",
+      "plane_id": "su34",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 9002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 9003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0010_e18g": {
+      "aircraft": "EA-18G",
+      "plane_id": "e18g",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 10002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 10003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0011_typn": {
+      "aircraft": "Typhoon",
+      "plane_id": "typn",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 11002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 11003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 11004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0012_f15j": {
+      "aircraft": "F-15J",
+      "plane_id": "f15j",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 12002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 12003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0013_a06e": {
+      "aircraft": "A-6E",
+      "plane_id": "a06e",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 13002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 13003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0014_rflm": {
+      "aircraft": "Rafale M",
+      "plane_id": "rflm",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 14002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 14003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0015_su25": {
+      "aircraft": "Su-25SM",
+      "plane_id": "su25",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 15002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 15003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "201",
+          "id": 15201001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Sea Hunter Skin"
+        }
+      ]
+    },
+    "PP0016_x40a": {
+      "aircraft": "X-40",
+      "plane_id": "x40a",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 16002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 16003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0017_mr2k": {
+      "aircraft": "Mirage 2000-5",
+      "plane_id": "mr2k",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 17002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 17003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 17004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        },
+        {
+          "donor": "201",
+          "id": 17201001,
+          "label": "Narrative Skin V",
+          "roman": "V",
+          "source": "Experimental Skin"
+        }
+      ]
+    },
+    "PP0018_fa36": {
+      "aircraft": "FA-36",
+      "plane_id": "fa36",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 18002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 18003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0019_ea36": {
+      "aircraft": "EA-36",
+      "plane_id": "ea36",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 19002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 19003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0020_m29a": {
+      "aircraft": "MiG-29A",
+      "plane_id": "m29a",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 20002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 20003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 20004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        },
+        {
+          "donor": "202",
+          "id": 20202001,
+          "label": "Narrative Skin V",
+          "roman": "V",
+          "source": "Yellow Rider Skin"
+        }
+      ]
+    },
+    "PP0021_su57": {
+      "aircraft": "Su-57",
+      "plane_id": "su57",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 21002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 21003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 21004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0022_f16c": {
+      "aircraft": "F-16C",
+      "plane_id": "f16c",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 22002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 22003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 22004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0023_f14d": {
+      "aircraft": "F-14D",
+      "plane_id": "f14d",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 23002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 23003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 23004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0024_f18f": {
+      "aircraft": "F/A-18F",
+      "plane_id": "f18f",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 24002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 24003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0025_f15e": {
+      "aircraft": "F-15E",
+      "plane_id": "f15e",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 25002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 25003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 25004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0026_su47": {
+      "aircraft": "Su-47",
+      "plane_id": "su47",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 26002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 26003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 26004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        },
+        {
+          "donor": "202",
+          "id": 26202001,
+          "label": "Narrative Skin V",
+          "roman": "V",
+          "source": "Splinter Camo Skin"
+        }
+      ]
+    },
+    "PP0027_m21b": {
+      "aircraft": "MiG-21bis",
+      "plane_id": "m21b",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 27002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 27003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "202",
+          "id": 27202001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Red Jet Skin"
+        }
+      ]
+    },
+    "PP0028_su35": {
+      "aircraft": "Su-35S",
+      "plane_id": "su35",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 28002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 28003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "202",
+          "id": 28202001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Arctic Splinter Camo Skin"
+        }
+      ]
+    },
+    "PP0029_m31b": {
+      "aircraft": "MiG-31B",
+      "plane_id": "m31b",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 29002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 29003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 29004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0030_su33": {
+      "aircraft": "Su-33",
+      "plane_id": "su33",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 30002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 30003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "004",
+          "id": 30004001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Shadows Skin"
+        }
+      ]
+    },
+    "PP0031_e06b": {
+      "aircraft": "EA-6B",
+      "plane_id": "e06b",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 31002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 31003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "201",
+          "id": 31201001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Gray Wolf Skin"
+        }
+      ]
+    },
+    "PP0032_f18e": {
+      "aircraft": "F/A-18E",
+      "plane_id": "f18e",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 32002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 32003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        },
+        {
+          "donor": "202",
+          "id": 32202001,
+          "label": "Narrative Skin IV",
+          "roman": "IV",
+          "source": "Blue Camo Skin"
+        }
+      ]
+    },
+    "PP0034_f14a": {
+      "aircraft": "F-14A",
+      "plane_id": "PP0034_f14a",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 34002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "003",
+          "id": 34003001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "Special Skin"
+        }
+      ]
+    },
+    "PP0037_su30sm_L001": {
+      "aircraft": "Su-30SM -MHY-",
+      "plane_id": "PP0037_su30sm_L001",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 137002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "101",
+          "id": 137101001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "I3 Skin"
+        }
+      ]
+    },
+    "PP0038_adfx02": {
+      "aircraft": "ADFX-02 -PIX-",
+      "plane_id": "adfx02",
+      "profiles": [
+        {
+          "label": "Narrative Skin",
+          "roman": "I",
+          "source": "Narrative Skin"
+        },
+        {
+          "donor": "002",
+          "id": 138002001,
+          "label": "Narrative Skin II",
+          "roman": "II",
+          "source": "Sotoa Skin"
+        },
+        {
+          "donor": "101",
+          "id": 138101001,
+          "label": "Narrative Skin III",
+          "roman": "III",
+          "source": "I3 Skin"
+        }
+      ]
+    }
+  },
+  "schema": 1,
+  "totals": {
+    "added": 11,
+    "additional": 93,
+    "aircraft": 35,
+    "conflicts": 4,
+    "shadows": 12,
+    "total": 128
+  }
+}

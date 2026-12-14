@@ -1,0 +1,22 @@
+[
+  "SkinID",
+  "PlaneStringID",
+  "SkinStringID",
+  "DecalMaterialRef",
+  "SkinType",
+  "SkinCategory",
+  "EmblemProhibition_FrontLeftSide",
+  "EmblemProhibition_FrontRightSide",
+  "EmblemProhibition_LeftWingTop",
+  "EmblemProhibition_LeftWingBottom",
+  "EmblemProhibition_RightWingTop",
+  "EmblemProhibition_RightWingBottom",
+  "EmblemProhibition_LeftTail",
+  "EmblemProhibition_RightTail",
+  "BannerAircraftImageRef",
+  "SkinNameTextID",
+  "SkinDescriptionTextID",
+  "MenuIconImageRef",
+  "SortNumber",
+  "DLCID"
+]

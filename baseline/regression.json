@@ -1,0 +1,147 @@
+{
+  "state_fix": {
+    "version": "0.9.11",
+    "regression": {
+      "PP0030_su33": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0010_e18g": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0019_ea36": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0031_e06b": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0013_a06e": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0001_a10c": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0002_f02a": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0025_f15e": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0015_su25": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0009_su34": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0007_f18c": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0003_f04e": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0006_f35c": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0032_f18e": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0024_f18f": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0008_j39e": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0017_mr2k": {
+        "slots": 5,
+        "old_failed": 4,
+        "new_failed": 0
+      },
+      "PP0014_rflm": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0028_su35": {
+        "slots": 4,
+        "old_failed": 3,
+        "new_failed": 0
+      },
+      "PP0026_su47": {
+        "slots": 5,
+        "old_failed": 4,
+        "new_failed": 0
+      },
+      "PP0038_adfx02": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      },
+      "PP0016_x40a": {
+        "slots": 3,
+        "old_failed": 2,
+        "new_failed": 0
+      }
+    },
+    "settings_processes": 6,
+    "containers_reused": 57,
+    "seconds": 21.63
+  },
+  "final_batch": {
+    "targets": [
+      "PP0034_f14a",
+      "PP0023_f14d",
+      "PP0004_f15c",
+      "PP0012_f15j",
+      "PP0022_f16c",
+      "PP0005_f22a",
+      "PP0011_typn",
+      "PP0027_m21b",
+      "PP0020_m29a",
+      "PP0029_m31b",
+      "PP0037_su30sm_L001",
+      "PP0021_su57",
+      "PP0018_fa36"
+    ],
+    "pending": [],
+    "regression_seconds": 12.285716899990803,
+    "rejections": 8,
+    "layer_tests": {
+      "PP0020_m29a": {
+        "passed": 44,
+        "rejected": 12
+      }
+    },
+    "seconds": 67.206
+  }
+}
