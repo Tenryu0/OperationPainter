@@ -1,17 +1,116 @@
 # Operation Painter
 
-ACE COMBAT 8 离线战役涂装 MOD。35 架机型共用一套菜单，保留原版 Narrative Skin，另有 93 套剧情涂装。游戏继续决定飞行员、剧情阶段和强制涂装。详见[完整机型表](AIRCRAFT_CATALOG.md)。
+**Dynamic Narrative Skin Expansion for ACE COMBAT 8: WINGS OF THEVE**
 
-目前为 1.0.0 审核准备。冻结对象为已通过人工实机验收的 0.9.12，未发布 Release。源码仓库不带安装 ZIP。项目许可待权利人确定，暂未授予开源许可。
+Operation Painter expands the original Narrative Skin system with additional liveries based on existing in-game assets, while preserving the game's dynamic campaign markings, pilot identities and story progression.
 
-## 安装与使用
+**35 Aircraft · 93 Additional Narrative Skins · 128 Total Options**
 
-1. 退出游戏，停用旧测试包及重复的涂装容器。使用已配置的 UE4SS（Lua 5.4）及 IoStoreLoaderMod 1.3.1。仅用于离线战役，验收游戏构建为 26581806。
-2. 使用单一归档 `OperationPainter_Batch4_0.9.12_Grouped.zip`。便携版 2.5.4.1 在附加 MOD 管理中按 UE4SS 模组结构导入，确认两个目录均已部署。手动安装则把 ZIP 根下的两个目录合并进当前 UE4SS 的 Mods 目录。保留现有加载器及其配置。
-3. 检查 `Mods/OperationPainter/Scripts/main.lua` 和 `Mods/IoStoreLoaderMod/OperationPainter/` 下的 93 对 utoc、ucas。UE4SS 加载脚本和本项目原生组件，IoStoreLoaderMod 挂载独立材质。不要多套一层目录。仅启用已有加载器和 OperationPainter，不替换加载顺序文件。
-4. 在战役机库选中原生 Narrative Skin 后，从下拉菜单选用对应槽位。选择 I 恢复原版。普通静态皮肤仍通过原生列表选择。每架飞机单独记忆偏好。
-5. 卸载时退出游戏，移除本包的上述两个专属目录或在便携管理器中卸载本包。保留 IoStoreLoaderMod 本体。可选保留用户本地应用数据目录下的 OperationPainter 文件夹以便下次恢复偏好。
+## Features
 
-## 维护索引
+- Full coverage of 35 aircraft.
+- Additional narrative liveries based on existing in-game assets.
+- Dynamic pilot numbers, squadron markings and campaign progression.
+- Preservation of original story-specific and mandatory liveries.
+- Independent skin preferences for each aircraft.
+- Seamless switching between original and additional narrative skins.
+- One unified installation package.
 
-[开发总览](DEVELOPMENT_OVERVIEW.md) · [架构](ARCHITECTURE.md) · [构建](BUILD_GUIDE.md) · [变更](CHANGELOG.md) · [限制](KNOWN_ISSUES.md) · [第三方说明](THIRD_PARTY_NOTICES.md)
+Unlike conventional skin replacements, Operation Painter extends the existing narrative system without replacing the original Narrative Skin.
+
+## Installation
+
+### Requirements
+
+- ACE COMBAT 8 — PC / Steam
+- [UE4SS](https://github.com/UE4SS-RE/RE-UE4SS) (Lua 5.4)
+- IoStoreLoaderMod 1.3.1
+
+### Standard Installation
+
+1. Close the game and remove any previous version of Operation Painter.
+2. Download the installation ZIP from [Releases](https://github.com/Tenryu0/OperationPainter/releases) when available.
+3. Extract both included directories into your UE4SS `Mods` folder, preserving the existing loader and its configuration.
+4. Enable Operation Painter and launch the game.
+
+The resulting directory structure should be:
+
+```text
+Mods/
+├── OperationPainter/
+└── IoStoreLoaderMod/
+    └── OperationPainter/
+```
+
+### Portable Launcher Installation
+
+Operation Painter is also compatible with [AC8 Integrated Mod — Community Maintained Edition](https://github.com/Tenryu0/AC8-Integrated-Mod-Fix).
+
+Import the installation package through the Extra Mods manager and enable it before launching the game.
+
+The mouse flight control mod itself is not required.
+
+### Uninstallation
+
+Close the game and remove the two Operation Painter directories shown above, or uninstall the package through the portable launcher. Keep IoStoreLoaderMod itself installed.
+
+## Usage
+
+Select **Narrative Skin** in the campaign aircraft selection menu, then choose your preferred livery from the additional dropdown menu.
+
+- **I** — Original Narrative Skin
+- **II–V** — Additional narrative liveries, depending on the aircraft
+
+Your selection is saved independently for each aircraft.
+
+Regular skins remain accessible through the original skin selection menu.
+
+## Compatibility
+
+Designed for offline single-player campaigns.
+
+Original story restrictions and protected character-specific liveries remain intact. Markings baked directly into the original base textures may differ when using alternative liveries.
+
+Game updates may affect compatibility. Mods that modify the same narrative material references may conflict.
+
+See [Known Issues](KNOWN_ISSUES.md) for details.
+
+## For Developers
+
+Operation Painter uses prebuilt Material Instance Constant (MIC) variants and controlled runtime material routing to extend the native narrative skin system.
+
+The repository includes the runtime source code, automated production pipeline, resource analysis tools, aircraft configurations, material generation tools and regression tests.
+
+The original game remains responsible for pilot identities, narrative stages and material loading.
+
+Contributions, technical improvements and further research are welcome, subject to the project's licensing terms.
+
+| Documentation | Description |
+|---|---|
+| [Development Overview](DEVELOPMENT_OVERVIEW.md) | Technical research and development overview |
+| [Architecture](ARCHITECTURE.md) | Runtime routing and material architecture |
+| [Build Guide](BUILD_GUIDE.md) | Development environment and production pipeline |
+| [Aircraft Catalog](AIRCRAFT_CATALOG.md) | Aircraft and livery configurations |
+| [Changelog](CHANGELOG.md) | Development history |
+| [Known Issues](KNOWN_ISSUES.md) | Compatibility and limitations |
+| [Third-Party Notices](THIRD_PARTY_NOTICES.md) | Dependencies and acknowledgements |
+
+## Project Status
+
+All 35 aircraft passed in-game acceptance testing in version 0.9.12 on Steam Build 26581806.
+
+Version 1.0.0 is currently in release preparation. The installation ZIP is not included in the source repository.
+
+## Credits
+
+- **Tenryu0** — Project design, development, livery selection and in-game testing.
+- **OpenAI Codex** — AI-assisted development, technical research and automated production.
+- **UE4SS, IoStoreLoaderMod and ACE8 Skin Studio contributors** — Tools and infrastructure supporting the project.
+
+## Disclaimer
+
+Operation Painter is an unofficial community project and is not affiliated with Bandai Namco Entertainment or Project Aces.
+
+Original game assets and trademarks belong to their respective owners.
+
+Project licensing is pending.
