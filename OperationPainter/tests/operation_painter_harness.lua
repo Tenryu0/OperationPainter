@@ -228,8 +228,10 @@ local function scene(num)
     groups={LiveUILocalDataManager=groups.LiveUILocalDataManager}
     standalone=true
 end
-local function fresh(num)
+local function fresh(num,reason)
     missing,badParent,wrongField,failSoft=false,false,nil,false
+    missing=reason=="missing"
+    badParent=reason=="parent"
     callback=nil
     hooks,queue,pe,signal={}, {},{},nil
     refuseSetter,loadBlocked,throwSetter,afterLoad=nil,nil,nil,nil

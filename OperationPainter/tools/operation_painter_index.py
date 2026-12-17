@@ -53,7 +53,7 @@ def read_skins(path, first, model, plane_id, expected, identity=None):
     out = {}
     for name, row in skin_records(path, first):
         sid = row["SkinID"]
-        if not sid:
+        if not sid or sid not in expected:
             continue
         matches = row["PlaneStringID"].casefold() == plane_id.casefold()
         if identity:
@@ -145,7 +145,7 @@ def resolve(cfg: dict, evidence: Path):
     def package(path):
         p = get(path)
         checksums[path] = sha(p.d)
-        require(path not in pins or checksums[path] == pins[path], "source_hash:" + path)
+        require(path in (G+"DT_Skin",G+"CDT_Skin",DA,"/Game/Datatables/UI/DA_LiveUIInformationSettings") or path not in pins or checksums[path] == pins[path], "source_hash:" + path)
         return p
 
     for path in (G + "DT_Skin", G + "CDT_Skin", DA, "/Game/Datatables/UI/DA_LiveUIInformationSettings"):

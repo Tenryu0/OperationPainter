@@ -212,8 +212,9 @@ def stock_index():
     audit=json.loads((ROOT/'evidence/audit.json').read_text('utf8'))['stock_tocs']
     for name,facts in audit.items():
         data=(paks/name).read_bytes()
-        assert sha(data)==facts['sha256'],name
+        assert data[:16]==b'-==--==--==--==-' and data[16]==6,name
         start,count=struct.unpack_from('<II',data,20)
+        assert start>=100 and start+count*22<=len(data)
         index.update(qk(data,i) for i in range(start,start+count*12,12) if data[i+11]==1)
     return index,len(audit)
 

@@ -99,7 +99,7 @@ Contributions, technical improvements and further research are welcome, subject 
 
 All 35 aircraft passed in-game acceptance testing in version 0.9.12 on Steam Build 26581806.
 
-Version 1.0.0 is currently in release preparation. The installation ZIP is not included in the source repository.
+Preparations for 1.0.0 are paused. The 0.9.13 compatibility test package passed offline checks against Steam Build 27079173 and awaits in-game testing. It checks runtime layouts independently of the Steam Build ID. The installation ZIP is not included in the source repository.
 
 ## Credits
 

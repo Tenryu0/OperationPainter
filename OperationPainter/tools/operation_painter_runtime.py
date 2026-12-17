@@ -50,8 +50,11 @@ def emit(plan, variants, version, legacy):
         return '(' + ' || '.join(f'((n)=={i})' for i in sorted(ids)) + ')'
     story = [r['id'] for r in data['rows'].values()]
     assert set(story) < set(plan['menu_ids'])
+    owners={i//1000000 for i in plan['menu_ids']}
+    assert len(owners)==1 and min(owners)>0
     header = ('#pragma once\n'
               f'#define OP_PREF_KEY L"{data["model"]}"\n#define OP_LEGACY {int(legacy)}\n'
+              f'#define OP_OWNER {min(owners)}\n'
               f'#define OP_MENU_IDS(n) {pred(plan["menu_ids"])}\n'
               f'#define OP_STORY_IDS(n) {pred(story)}\n')
     if len(data['profiles']) == 5:
@@ -59,7 +62,7 @@ def emit(plan, variants, version, legacy):
     return ('-- Operation Painter. Generated from the checked index.\nreturn '+literal(data)+'\n').encode(), header.encode()
 
 
-def compile_runtime(evidence, header, scripts, test):
+def compile_runtime(evidence, header, scripts, test, image=None):
     pf = [Path(os.environ[x]) for x in ('ProgramFiles(x86)','ProgramFiles')]
     kit = next(p/'Windows Kits/10' for p in pf if (p/'Windows Kits/10').exists())
     sdk = max(p.name for p in (kit/'Lib').iterdir() if (p/'um/x64/kernel32.lib').is_file())
@@ -81,6 +84,12 @@ def compile_runtime(evidence, header, scripts, test):
         flags = [cl,'/nologo','/O2','/MT','/W4','/WX','/std:c17','/utf-8','/Brepro','/I.']
         def dll(name,*inputs):
             run(*flags,'/LD',*inputs,'/link','/Brepro','/DYNAMICBASE','/NXCOMPAT','/OUT:'+name)
+        if image:
+            run(*flags,'/I'+str(NATIVE),TESTS/'compat.c','/link','/OUT:compat.exe')
+            run(wd/'compat.exe',image)
+            run(*flags,TESTS/'operation_painter_selector.c','/link','/OUT:selector.exe')
+            run(wd/'selector.exe')
+            return {}
         dll('OperationPainterPaths.dll',NATIVE/'operation_painter_paths.c')
         dll('OperationPainterSelector.dll',NATIVE/'operation_painter_selector.c',NATIVE/'operation_painter_preferences.c')
         if test:

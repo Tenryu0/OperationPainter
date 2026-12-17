@@ -72,5 +72,13 @@ for n=1,#Config.profiles do
     end
     rounds=rounds+1
 end
+for _,reason in ipairs({"missing","parent"}) do
+    selection=2
+    local start=#loglines+1
+    fresh("hangar",reason)
+    picker();tick(110);all(1);assert(has("MIC_ERROR",start))
+    assert(not combo)
+    leave()
+end
 assert(forbidden==0)
 return rounds,failed

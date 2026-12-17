@@ -9,14 +9,15 @@ from operation_painter_state import replay
 from lupa.lua54 import LuaRuntime
 if not __debug__:raise RuntimeError('Do not use -O')
 load=lambda path:json.loads(path.read_text('utf8'))
-baseline=load(home/'baseline/accepted.json')
+accepted=load(home/'baseline/accepted.json')
+baseline=load(home/'baseline/candidate.json')
 cfg=load(root/'config/models.json')
 sha=lambda b:hashlib.sha256(b).hexdigest()
 prefix=rt.PREFIX
-def check():
+def check(baseline=baseline,asset=None):
     os.chdir(root)
     for k,h in baseline['sources'].items():assert sha((home/k).read_bytes())==h,k
-    asset=home/'dist'/baseline['zip']
+    asset=asset or home/'dist'/baseline['zip']
     assert sha(asset.read_bytes())==baseline['sha256']
     assert len(cfg)==35 and list(cfg)==baseline['order']
     cat=load(root/'config/OperationPainter_catalog.json')['models']

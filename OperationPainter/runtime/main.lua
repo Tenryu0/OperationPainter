@@ -43,7 +43,7 @@ local function start()
         sync(S.poll)
         return not enabled
     end)
-    log("READY","v="..P.version.." build=26581806 model="..P.model.." slots="..#P.profiles)
+    log("READY","v="..P.version.." compat=layout model="..P.model.." slots="..#P.profiles)
 end
 local ok,err=pcall(start)
 if not ok then log("DISABLED",err) end

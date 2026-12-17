@@ -42,7 +42,7 @@ def actors(entry,body):
         assert pkg.path==path and pkg.deps.count(body.split('.')[0])==1,path
         if role!='display':assert all(cls in t for t in tables),path
         if role!='wing':
-            assert indexed[path]==(ix.package_id(path).to_bytes(8,'little').hex()+'00000001',len(pkg.d)),path
+            assert indexed[path][0]==ix.package_id(path).to_bytes(8,'little').hex()+'00000001' and pkg.d,path
         i,=[i for i,(name,_) in enumerate(pkg.exports) if name==cls]
         assert ix.qk(pkg.d,pkg.h[8]+72*i+32)==0x6b62d0815847a520,path
         result[role]=path+'.'+cls

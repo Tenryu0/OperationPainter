@@ -1,4 +1,4 @@
-/* AC8 26581806 x64: two read-only, fixed-layout menu queries.
+/* AC8 layout-checked x64: two read-only, fixed-layout menu queries.
  * No detours, game function calls, allocation, external process or file access.
  * No Lua imports. Lua 5.4 returns the last N arguments; the first return is
  * the answer. The other returned sentinels are discarded by the caller.
@@ -27,7 +27,9 @@ static int picker(Bytes w) {
         if(i==index) id=k;
         if(k==0) ++zero;
         else if(plane_skin(k)) ++own;
-        else if(k>0) ++other;
+        /* Unknown ordinary rows can coexist with known rows. They never authorize a write. */
+        else if(k<0) return 4;
+        else if(k/1000000!=OP_OWNER) ++other;
     }
     if(!own && other) return 3;
     if(!own || other || zero>1 || id<0) return 4;
@@ -54,13 +56,7 @@ static int edit(Bytes manager) {
     return 4;
 }
 #ifndef SELECTOR_TEST
-static int host(void) {
-    Bytes image=(Bytes)GetModuleHandleW(NULL);
-    if(!image || AT(WORD,image,0)!=0x5a4d) return 0;
-    Bytes pe=image+AT(DWORD,image,0x3c);
-    return AT(DWORD,pe,0)==0x4550 && AT(WORD,pe,4)==0x8664 &&
-        AT(DWORD,pe,8)==0x6af3d2ba && AT(DWORD,pe,24+56)==0x215f4000;
-}
+#include "operation_painter_compat.h"
 #endif
 /* Only accept the exact Lua 5.4 x64 call shape used by menu.lua.
  * Count 5 returns -1 for a different host. Count 0 fails closed. */
@@ -74,7 +70,7 @@ static int query(Bytes L,int model) {
         if(AT(int64_t,a,16)!=0x534e4949 || AT(int64_t,a,32)!=-1) return 0;
         for(int i=0;i<4;i++) if(AT(int64_t,a,48+i*16)!=4-i) return 0;
 #ifndef SELECTOR_TEST
-        if(!host()) return 5;
+        if(!op_host()) return 5;
 #endif
         Bytes object=AT(Bytes,a,0);
         if(!sane(object)) return 0;

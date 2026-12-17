@@ -69,13 +69,15 @@ def toc(i):
     if not __debug__:raise RuntimeError('Reader validation requires assertions')
     f=paks/f'pakchunk{i}-Windows.utoc'
     d=f.read_bytes()
-    assert sha(d)==json.loads((project/'evidence/audit.json').read_text(encoding='utf8'))['stock_tocs'][f.name]['sha256']
+    # The TOC is checked structurally and each accessed block is hashed below.
     h,n,bc,sz,methods,width,bs=struct.unpack_from('<7I',d,20)
     assert d[:16]==b'-==--==--==--==-' and d[16]==6 and h>=100
+    assert 100<=h<=len(d) and 0<n<=(len(d)-h)//22 and bc>0
     assert sz==12 and 0<bs and methods==1 and width>=5 and uk(d,52)==1
     b=h+n*22+4*(uk(d,84)+uk(d,96))
     s=b+bc*sz+methods*width
     assert d[80]&6==6 and d[b+bc*sz:b+bc*sz+5]==b'Oodle'
+    assert s+4<=len(d) and b>=h+n*22
     start=s+4+2*uk(d,s)
     assert start+bc*20+uk(d,48)==len(d)-33*n
     ix={d[h+j*12:h+j*12+12]:j for j in range(n)}

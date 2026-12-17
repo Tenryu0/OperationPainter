@@ -11,7 +11,7 @@ return function(R,log,dir,P)
     local controlId,pageKey,lastPage
     local function read(fn,o)
         local v=fn(math.tointeger(o:GetAddress()),0x534e4949,-1,4,3,2,1)
-        if v==-1 then error("unsupported_AC8_executable") end
+        if v==-1 then error("AC8_layout_or_completion_incompatible") end
         if not v then error("selector_abi_or_read_failed") end
         return v
     end

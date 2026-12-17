@@ -1,4 +1,4 @@
-/* Only the transient configured aircraft narrative MIC names, AC8 26581806 Win64.
+/* Only the transient configured aircraft narrative MIC names, AC8 layout-checked Win64.
  * No engine calls. No allocation, retained pointers, FString or TSoftObjectPtr copies.
  * The reflected Find result must agree with the live map, key, ID and current names.
  */
@@ -63,13 +63,7 @@ static int visit(Bytes manager, const SkinRow *observed, int id, Names original,
 }
 
 #ifndef PATHS_FIXTURE
-static int supported(void){
-    Bytes exe=(Bytes)GetModuleHandleW(NULL);
-    if(!exe||((const IMAGE_DOS_HEADER*)exe)->e_magic!=IMAGE_DOS_SIGNATURE)return 0;
-    const IMAGE_NT_HEADERS64 *pe=(const IMAGE_NT_HEADERS64*)(exe+((const IMAGE_DOS_HEADER*)exe)->e_lfanew);
-    return pe->Signature==IMAGE_NT_SIGNATURE && pe->FileHeader.Machine==IMAGE_FILE_MACHINE_AMD64 &&
-           pe->FileHeader.TimeDateStamp==0x6af3d2ba && pe->OptionalHeader.SizeOfImage==0x215f4000;
-}
+#include "operation_painter_compat.h"
 #endif
 /* Same Lua 5.4 ABI as the existing selector. Return one of the caller's
  * trailing small integer constants. No Lua stack modifications. */
@@ -86,7 +80,7 @@ __declspec(dllexport) int operation_painter_path(Bytes L) {
         if(args[8].value!=0x534e5032)return 0;
         for(int j=1;j<=7;j++)if(top[-j].value!=j)return 0;
 #ifndef PATHS_FIXTURE
-        if(!supported())return HOST;
+        if(!op_host())return HOST;
 #endif
         for(int k=2;k<8;k++)if(args[k].value<0||args[k].value>UINT32_MAX)return REJECT;
         if(args[2].value>INT32_MAX||args[7].value>2)return REJECT;
