@@ -1,6 +1,6 @@
 # Operation Painter 机型及槽位
 
-35 架机型，93 套新增剧情涂装，共 128 个选项。I 均为原版 Narrative Skin。单元格中的数字是原版来源 ID，不写入玩家存档。破折号表示无此槽位。共 12 架带 Shadows Skin，4 架同时有 V。
+35 架机型，95 套新增剧情涂装，共 130 个选项。I 均为原版 Narrative Skin。单元格中的数字是原版来源 ID，不写入玩家存档。破折号表示无此槽位。共 12 架带 Shadows Skin，4 架同时有 V。
 
 ## Fighter
 
@@ -16,7 +16,7 @@
 |MiG-21bis|Narrative Skin|Sotoa Skin · 27002001|Special Skin · 27003001|Red Jet Skin · 27202001|—|
 |MiG-29A|Narrative Skin|Sotoa Skin · 20002001|Special Skin · 20003001|Shadows Skin · 20004001|Yellow Rider Skin · 20202001|
 |MiG-31B|Narrative Skin|Sotoa Skin · 29002001|Special Skin · 29003001|Shadows Skin · 29004001|—|
-|Su-30SM -MHY-|Narrative Skin|Sotoa Skin · 137002001|I3 Skin · 137101001|—|—|
+|Su-30SM -MHY-|Narrative Skin|Sotoa Skin · 137002001|Special Skin · 137003001|I3 Skin · 137101001|—|
 |Su-57|Narrative Skin|Sotoa Skin · 21002001|Special Skin · 21003001|Shadows Skin · 21004001|—|
 |FA-36|Narrative Skin|Sotoa Skin · 18002001|Special Skin · 18003001|—|—|
 
@@ -35,7 +35,7 @@
 |Su-33|Narrative Skin|Sotoa Skin · 30002001|Special Skin · 30003001|Shadows Skin · 30004001|—|
 |Su-35S|Narrative Skin|Sotoa Skin · 28002001|Special Skin · 28003001|Arctic Splinter Camo Skin · 28202001|—|
 |Su-47|Narrative Skin|Sotoa Skin · 26002001|Special Skin · 26003001|Shadows Skin · 26004001|Splinter Camo Skin · 26202001|
-|ADFX-02 -PIX-|Narrative Skin|Sotoa Skin · 138002001|I3 Skin · 138101001|—|—|
+|ADFX-02 -PIX-|Narrative Skin|Sotoa Skin · 138002001|Special Skin · 138003001|I3 Skin · 138101001|—|
 |X-40|Narrative Skin|Sotoa Skin · 16002001|Special Skin · 16003001|—|—|
 
 ## Attacker

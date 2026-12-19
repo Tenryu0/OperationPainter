@@ -1,15 +1,60 @@
 {
   "schema": 1,
-  "slots": ["I", "II", "III", "IV", "V"],
+  "slots": [
+    "I",
+    "II",
+    "III",
+    "IV",
+    "V"
+  ],
   "aircraft": {
-    "Fighter": ["F-14A", "F-14D", "F-15C", "F-15J", "F-16C", "F-22A", "Typhoon", "MiG-21bis", "MiG-29A", "MiG-31B", "Su-30SM -MHY-", "Su-57", "FA-36"],
-    "Multirole": ["F/A-18C", "F-4E", "F-35C", "F/A-18E", "F/A-18F", "Gripen E", "Mirage 2000-5", "Rafale M", "Su-33", "Su-35S", "Su-47", "ADFX-02 -PIX-", "X-40"],
-    "Attacker": ["A-6E", "A-10C", "F-2A", "F-15E", "Su-25SM", "Su-34"],
-    "Electronic Warfare": ["EA-6B", "EA-18G", "EA-36"]
+    "Fighter": [
+      "F-14A",
+      "F-14D",
+      "F-15C",
+      "F-15J",
+      "F-16C",
+      "F-22A",
+      "Typhoon",
+      "MiG-21bis",
+      "MiG-29A",
+      "MiG-31B",
+      "Su-30SM -MHY-",
+      "Su-57",
+      "FA-36"
+    ],
+    "Multirole": [
+      "F/A-18C",
+      "F-4E",
+      "F-35C",
+      "F/A-18E",
+      "F/A-18F",
+      "Gripen E",
+      "Mirage 2000-5",
+      "Rafale M",
+      "Su-33",
+      "Su-35S",
+      "Su-47",
+      "ADFX-02 -PIX-",
+      "X-40"
+    ],
+    "Attacker": [
+      "A-6E",
+      "A-10C",
+      "F-2A",
+      "F-15E",
+      "Su-25SM",
+      "Su-34"
+    ],
+    "Electronic Warfare": [
+      "EA-6B",
+      "EA-18G",
+      "EA-36"
+    ]
   },
   "second": "Sotoa Skin",
   "third": "Special Skin",
-  "third_overrides": {"Su-30SM -MHY-": "I3 Skin", "ADFX-02 -PIX-": "I3 Skin"},
+  "third_overrides": {},
   "priority": "Shadows Skin",
   "previous_fourth": {
     "EA-6B": "Gray Wolf Skin",
@@ -24,5 +69,9 @@
     "Su-33": "Shadows Skin",
     "Su-35S": "Arctic Splinter Camo Skin",
     "Su-47": "Splinter Camo Skin"
+  },
+  "fourth_i3_overrides": {
+    "Su-30SM -MHY-": "I3 Skin",
+    "ADFX-02 -PIX-": "I3 Skin"
   }
 }

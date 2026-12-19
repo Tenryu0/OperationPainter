@@ -12,7 +12,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -B OperationPainter/verify.py
 ```
 
-脚本先核对 SHA-256、成员大小写唯一性、CRC、逐文件摘要、入口和运行时模板，再使用 Lua 模拟展示机返回，并在六个独立进程的临时用户数据目录中验证机型选择。通过标准为 PASS 35 93 128 和 state passes=6。该测试不验证实际画面。
+脚本先核对 SHA-256、成员大小写唯一性、CRC、逐文件摘要、入口和运行时模板，再使用 Lua 模拟展示机返回，并在六个独立进程的临时用户数据目录中验证机型选择。通过标准为 PASS 35 95 130 和 state passes=6。该测试不验证实际画面。
 
 ## 原版索引与构建环境
 
@@ -34,7 +34,7 @@ python -m venv .venv
 .venv/Scripts/python.exe -B OperationPainter/build.py layout
 ```
 
-check 读取本机资源，核对 35 份角色、蓝图、涂装和保护配置，写入 build 下各机型的审计索引。layout 需要 dist 中验收 ZIP，编译经哈希锁定的加载器目录扫描片段，在临时目录校验默认 93、禁用 0、启用 93 及每对容器的 retoc 完整性。不会在游戏中挂载。
+check 读取本机资源，核对 35 份角色、蓝图、涂装和保护配置，写入 build 下各机型的审计索引。layout 需要 dist 中验收 ZIP，编译经哈希锁定的加载器目录扫描片段，在临时目录校验默认 95、禁用 0、启用 95 及每对容器的 retoc 完整性。不会在游戏中挂载。
 
 ## 仅供后续复现
 
@@ -50,4 +50,11 @@ check 读取本机资源，核对 35 份角色、蓝图、涂装和保护配置�
 
 运行 `python -B OperationPainter/update.py`。需要完整本地配置和 dist 中 baseline/accepted.json 锁定的 0.9.12 原包。此入口核验实际程序文件、原版索引和已封装 MIC，读取每个旧容器并逐项检查导入、父链、纹理和剧情行。未调用 MIC 生成器。容器存在差异时应先复核对应机型，不自动重建或登记验收。通过后输出 0.9.13 测试包和 candidate.json。仅在需要重新构建测试包时运行。普通用户更新游戏无需调用生产脚本。
 
-verify.py、build.py layout 和 reproduce 现以 candidate.json 为目标。accepted.json 保留历史人工基准。旧版完整工程见 Git 提交 e0cd99b。所有测试镜像均在内存内操作，不能用修改游戏程序的办法执行负例。脚本需要原版游戏文件读取权限，产物目录仍为 build 和 dist。
+verify.py、build.py layout 和 reproduce 以当前的 `baseline/candidate.json` 为目标。`baseline/accepted.json` 保留 0.9.12 的历史人工基准，`baseline/candidate_0.9.13.json` 保留 0.9.13 的回归对照。旧版完整工程见 Git 提交 e0cd99b。所有测试镜像均在内存内操作，不能用修改游戏程序的办法执行负例。脚本需要原版游戏文件读取权限，产物目录仍为 build 和 dist。
+
+
+## 0.9.14 双机定向复现
+
+从 0.9.13 对照输入复现时使用 `python -B OperationPainter/update_special_0914.py`。需要 `dist/` 中摘要匹配的 0.9.13 ZIP 和已经配置的本机读取环境。应在独立工作副本复现，不运行脚本来准备或覆盖正式发行附件。
+
+脚本只重建 Su-30SM -MHY- 和 ADFX-02 -PIX-，并要求其他 ZIP 成员与原生模块逐字节一致。可选的 `OP_PATHS.loader` 指向现有 IoStoreLoaderMod 的只读扫描器源码目录。脚本生成新的本地候选，不安装、不发布。v0.9.14 正式附件沿用维护者实测过的原 ZIP，没有重新构建。

@@ -23,7 +23,7 @@ def check():
         assert ids.isdisjoint(p['menu_ids'])
         ids.update(p['menu_ids'])
         plans[m]=p
-    assert sum(len(p['profiles']) for p in plans.values())==128
+    assert sum(len(p['profiles']) for p in plans.values())==baseline["options"]
     print('stock PASS',len(plans))
     return plans
 def reproduce(plans):

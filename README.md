@@ -4,7 +4,7 @@
 
 Operation Painter expands the original Narrative Skin system with additional liveries based on existing in-game assets, while preserving the game's dynamic campaign markings, pilot identities and story progression.
 
-**35 Aircraft · 93 Additional Narrative Skins · 128 Total Options**
+**35 Aircraft · 95 Additional Narrative Skins · 130 Total Options**
 
 ## Features
 
@@ -29,7 +29,7 @@ Unlike conventional skin replacements, Operation Painter extends the existing na
 ### Standard Installation
 
 1. Close the game and remove any previous version of Operation Painter.
-2. Download the installation ZIP from [Releases](https://github.com/Tenryu0/OperationPainter/releases) when available.
+2. Download `OperationPainter_0.9.14_Grouped.zip` from [Release v0.9.14](https://github.com/Tenryu0/OperationPainter/releases/tag/v0.9.14).
 3. Extract both included directories into your UE4SS `Mods` folder, preserving the existing loader and its configuration.
 4. Enable Operation Painter and launch the game.
 
@@ -61,7 +61,7 @@ Select **Narrative Skin** in the campaign aircraft selection menu, then choose y
 - **I** — Original Narrative Skin
 - **II–V** — Additional narrative liveries, depending on the aircraft
 
-Your selection is saved independently for each aircraft.
+Your selection is saved independently for each aircraft. On Su-30SM -MHY- and ADFX-02 -PIX-, III is now Special Skin and IV is I3. The saved preference tracks the slot, so choose IV once to keep the old I3 appearance.
 
 Regular skins remain accessible through the original skin selection menu.
 
@@ -99,7 +99,7 @@ Contributions, technical improvements and further research are welcome, subject 
 
 All 35 aircraft passed in-game acceptance testing in version 0.9.12 on Steam Build 26581806.
 
-Preparations for 1.0.0 are paused. The 0.9.13 compatibility test package passed offline checks against Steam Build 27079173 and awaits in-game testing. It checks runtime layouts independently of the Steam Build ID. The installation ZIP is not included in the source repository.
+The maintainer confirmed the v0.9.14 package in-game on Steam Build 27079173. This update changes the Su-30SM -MHY- and ADFX-02 -PIX- livery options; the other 33 aircraft and shared runtime are unchanged. See the [release notes](docs/RELEASE-v0.9.14.md). The installation ZIP is distributed as a release asset, not stored in the source repository.
 
 ## Credits
 

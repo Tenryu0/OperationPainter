@@ -36,7 +36,7 @@
     "PP0021_su57",
     "PP0018_fa36"
   ],
-  "manual_acceptance": false,
+  "manual_acceptance": true,
   "build": "27079173",
   "files": {
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0001_a10c_III_P.ucas": "aaecaf9c4364ef7fac45659956170173472b9e6005902b869f4b2cf4cc69ed50",
@@ -217,12 +217,12 @@
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0034_f14a_III_P.utoc": "13e8255761aba8d6adf8fc049d573ce7068e3e03eb02856381ff6504b882aa10",
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0034_f14a_II_P.ucas": "12ac736224e8cabd9933c63aabd6a62d481e765ddf811be03ed79d14c096d6f5",
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0034_f14a_II_P.utoc": "3880a38793e473a76bf323763e22656c34390ac8a1a8a8b92aaeec80e33b9597",
-    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_III_P.ucas": "ff7a27a5f7774d01b2a1af1a31104acc32d9af39dcdc88c457507be8b4ab12f0",
-    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_III_P.utoc": "ed398d7919db186e1ea1170a978e820eb538a80008f56a736db73781bd58bec1",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_III_P.ucas": "4613536a7bc983c1755dc7d3640f3c4be0aaf033b92894c11d393bca83609364",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_III_P.utoc": "d0b679c7944d693a2ad400ba64d317c6833bd9d865268de2162ccfe06cf76bd0",
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_II_P.ucas": "cd2a42a9da4ac7df46833d703f0f0d8c5c695a25ef0432bf88f87bc14ab08aba",
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_II_P.utoc": "7e4824fb14b35359117ba2f8dcd14621b9dc6bfeade2d3bdb5376c7d99598711",
-    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_III_P.ucas": "b1c015d4ce7994939da6f4f920d22c05311c842004a5705f43eb19ec9309690d",
-    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_III_P.utoc": "c334e4a34ef9ed0762a86ff6f4b1b79874b82780d11c57302deaa71a1580f8c1",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_III_P.ucas": "6487defdf4753fab1ffb5d695e3fb0aaa680ce1d9c4b497b8f003f39cf1e5a22",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_III_P.utoc": "b5bf3ba37e74f53ab09aefb4c0d5be554ceaf912dea1973ffda7b44f2335b20d",
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_II_P.ucas": "49e607774ad5ea56ee05e627c38a2f816a633adc8e7faaf3981ddc9676613349",
     "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_II_P.utoc": "8153a94cbf9010c61132b92f67b7b7d992cdeac3282cdf4ff5ad05df772ca00e",
     "OperationPainter/Scripts/PP0001_a10c/OperationPainterPaths.dll": "ea7670305a0c67e1d77df37a20bd3b859534aa5a6230cacea2f9a88c5258e183",
@@ -596,7 +596,7 @@
     "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_menu.lua": "04f74f6e73dc123f9278bfe8f48b2075d14ecf8ecfde7648c2ddd12000fc57ab",
     "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_policy.lua": "bc43f65af6703a88330a161586facda0754f1dfbd34708b150ed2337c412be0f",
     "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_preferences.lua": "00ea69751b9bddb342221e5f85b418efaeb6c1f6012562ae9283bebbb4571eda",
-    "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_profiles.lua": "a4bf77172c3974990c617238638cb8d6f27adf5b3385c67c74b35eab179ca2fb",
+    "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_profiles.lua": "c0ae9e692e0df887a83c85071a8522afb8f1ab043ea80be61cee89356f9903a5",
     "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_route.lua": "c887a42c9390a71d82626ea0e85c5e9f327335989d94d5f5c839fd4ca07b7767",
     "OperationPainter/Scripts/PP0037_su30sm_L001/operation_painter_session.lua": "700e5d7b91e736d8c56c9e282f6ff0602f6f72b994f85c2d823d7809fea2b4fe",
     "OperationPainter/Scripts/PP0038_adfx02/OperationPainterPaths.dll": "7c63d6010fd74c6c9864191f2ee0dfa47ed14547d01cac78e9acd3e371f54dff",
@@ -607,14 +607,18 @@
     "OperationPainter/Scripts/PP0038_adfx02/operation_painter_menu.lua": "04f74f6e73dc123f9278bfe8f48b2075d14ecf8ecfde7648c2ddd12000fc57ab",
     "OperationPainter/Scripts/PP0038_adfx02/operation_painter_policy.lua": "bc43f65af6703a88330a161586facda0754f1dfbd34708b150ed2337c412be0f",
     "OperationPainter/Scripts/PP0038_adfx02/operation_painter_preferences.lua": "00ea69751b9bddb342221e5f85b418efaeb6c1f6012562ae9283bebbb4571eda",
-    "OperationPainter/Scripts/PP0038_adfx02/operation_painter_profiles.lua": "9620e565304f05ef408680e89492e788b3be46c3e1e59a50afe644edbdfb9dd4",
+    "OperationPainter/Scripts/PP0038_adfx02/operation_painter_profiles.lua": "bedbf81f5f327beb22c36bbb9de4dc9bd47a60b5d3abe178711f13ede4634ccc",
     "OperationPainter/Scripts/PP0038_adfx02/operation_painter_route.lua": "c887a42c9390a71d82626ea0e85c5e9f327335989d94d5f5c839fd4ca07b7767",
     "OperationPainter/Scripts/PP0038_adfx02/operation_painter_session.lua": "700e5d7b91e736d8c56c9e282f6ff0602f6f72b994f85c2d823d7809fea2b4fe",
     "OperationPainter/Scripts/main.lua": "449244ee2c8db7773e9dff909908737686e0510839d2877d0f19376a3b27ce01",
-    "OperationPainter/enabled.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    "OperationPainter/enabled.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_IV_P.utoc": "94b2f1c3f3b11d6f546f9937b0242751c8fbe2dbb538fcadee018604c4871476",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0038_adfx02_IV_P.ucas": "336123a87f39cc4c71c070e914566c7334d227de12b6e79a6bc7e457ca2bd740",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_IV_P.utoc": "ba36510d22dbb38732db42a26025a4012b17dd9269239fd432d524b868f460f9",
+    "IoStoreLoaderMod/OperationPainter/OperationPainter_PP0037_su30sm_L001_IV_P.ucas": "9d0d9287ec7299f5567b6daa9a3eed63a1151fa91442628e79a72c018d4a742c"
   },
-  "zip": "OperationPainter_0.9.13_Grouped.zip",
-  "sha256": "7bf320e876d1b18ba7e9b563230ee45f5d3d548e2691b18c9eb2ff52e0637236",
+  "zip": "OperationPainter_0.9.14_Grouped.zip",
+  "sha256": "385be62dbefd34041346c23fab2f5c11cfc2298dc669eae94dcb3c02c0df6091",
   "checks": {
     "PP0030_su33": {
       "passed": 44,
@@ -707,9 +711,9 @@
       "distinct_cross_slot": 220
     },
     "PP0038_adfx02": {
-      "passed": 33,
-      "rejected": 165,
-      "distinct_cross_slot": 66
+      "passed": 44,
+      "rejected": 264,
+      "distinct_cross_slot": 132
     },
     "PP0016_x40a": {
       "passed": 33,
@@ -777,8 +781,8 @@
       "distinct_cross_slot": 132
     },
     "PP0037_su30sm_L001": {
-      "passed": 33,
-      "rejected": 99,
+      "passed": 44,
+      "rejected": 132,
       "distinct_cross_slot": 0
     },
     "PP0021_su57": {
@@ -792,8 +796,8 @@
       "distinct_cross_slot": 66
     }
   },
-  "options": 128,
-  "pairs": 93,
+  "options": 130,
+  "pairs": 95,
   "versions": {
     "PP0030_su33": "0.9.13",
     "PP0010_e18g": "0.9.13",
@@ -813,7 +817,7 @@
     "PP0014_rflm": "0.9.13",
     "PP0028_su35": "0.9.13",
     "PP0026_su47": "0.9.13",
-    "PP0038_adfx02": "0.9.13",
+    "PP0038_adfx02": "0.9.14",
     "PP0016_x40a": "0.9.13",
     "PP0003_f04e": "0.9.13",
     "PP0006_f35c": "0.9.13",
@@ -827,7 +831,7 @@
     "PP0027_m21b": "0.9.13",
     "PP0020_m29a": "0.9.13",
     "PP0029_m31b": "0.9.13",
-    "PP0037_su30sm_L001": "0.9.13",
+    "PP0037_su30sm_L001": "0.9.14",
     "PP0021_su57": "0.9.13",
     "PP0018_fa36": "0.9.13"
   },
@@ -843,6 +847,20 @@
     "OperationPainter/native/operation_painter_paths.c": "93d98020a9fd236717f2bf2fbf9d1de9c6e461c78d23b719498ab89c536ffb73",
     "OperationPainter/native/operation_painter_preferences.c": "bd50194d2fd40cba5b7b443de80e06b34f1251cfe9c3d652daf2d00ba45fd201",
     "OperationPainter/native/operation_painter_selector.c": "6b97981f930b668f3a3371d455ecd1fc8f993925096fe53d3cced33963bcf2f8",
-    "OperationPainter/native/operation_painter_compat.h": "1721004fdb367f6b84720e0422c0181711c171fc0b6ba33562601cdf715f465b"
+    "OperationPainter/native/operation_painter_compat.h": "1721004fdb367f6b84720e0422c0181711c171fc0b6ba33562601cdf715f465b",
+    "OperationPainter/build.py": "368635978bcfabcfd4dd971a8be9734026a777f646fc8aab8801f63ad3b93ee1",
+    "OperationPainter/verify.py": "39504bfec6d436c0102200b44d55bd8d539c147ad24b45a94d7bf7351a3534eb",
+    "OperationPainter/update_special_0914.py": "4cfbd0b3ba7f1436ae26a737e0a43877a0fdfcce63ff4ec437b93a1ef154c747",
+    "OperationPainter/config/models.json": "e10ade12646e6aee1a205202706dd1bde2f0a2fe8df0db4c1cc56d4de77e3ebe",
+    "OperationPainter/config/OperationPainter_catalog.json": "084155828ef829172d3397c28b2ca7e27fd8352c38fcfe7d2a7becf181cdf684",
+    "OperationPainter/config/OperationPainter_selection.json": "1c8449ec71fa58b347a94d0af545a89dce1059ce6e66745efb972073c6d43845",
+    "evidence/labels.json": "847f244bede18914cedd706b36c2519f0f41b3eabe0443eaab733b56bbd15b2f"
+  },
+  "acceptance": {
+    "date": "2026-12-19",
+    "build": "27079173",
+    "source": "Maintainer confirmation",
+    "scope": "Operation Painter v0.9.14 release candidate; Su-30SM -MHY- and ADFX-02 -PIX- livery update",
+    "zip_sha256": "385be62dbefd34041346c23fab2f5c11cfc2298dc669eae94dcb3c02c0df6091"
   }
 }

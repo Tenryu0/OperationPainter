@@ -22,15 +22,15 @@ def check(baseline=baseline,asset=None):
     assert len(cfg)==35 and list(cfg)==baseline['order']
     cat=load(root/'config/OperationPainter_catalog.json')['models']
     assert {k:v['profiles'] for k,v in cfg.items()}=={k:v['profiles'] for k,v in cat.items()}
-    assert sum(len(v['profiles']) for v in cfg.values())==128
+    assert sum(len(v['profiles']) for v in cfg.values())==baseline["options"]
     with zipfile.ZipFile(asset) as z,tempfile.TemporaryDirectory(dir=root) as tmp:
         wd=Path(tmp)
-        assert not z.testzip() and len(z.namelist())==len(set(k.casefold() for k in z.namelist()))==573
+        assert not z.testzip() and len(z.namelist())==len(set(k.casefold() for k in z.namelist()))==len(baseline["files"])
         assert {k:sha(z.read(k)) for k in z.namelist()}==baseline['files']
         assert z.read(prefix+'main.lua')==(root/'entry.lua').read_bytes()
         assert re.findall(r'dofile\(dir.."([^/]+)/main.lua"',(root/'entry.lua').read_text())==list(cfg)
         pairs={k[:-5] for k in z.namelist() if k.endswith('.utoc')}
-        assert len(pairs)==93 and pairs=={k[:-5] for k in z.namelist() if k.endswith('.ucas')}
+        assert len(pairs)==baseline["pairs"] and pairs=={k[:-5] for k in z.namelist() if k.endswith('.ucas')}
         assert all(k.startswith('IoStoreLoaderMod/OperationPainter/') and k.count('/')==2 for k in pairs)
         z.extractall(wd)
         (wd/'scratch').mkdir()
@@ -46,5 +46,6 @@ def check(baseline=baseline,asset=None):
             total+=n
         for step in range(6):
             subprocess.run([sys.executable,'-B',str(root/'tests/operation_painter_state.py'),str(step)],cwd=wd,env=env,check=True)
+        assert total==baseline['options']
         print('PASS',len(cfg),len(pairs),total,'state passes=6',baseline['sha256'])
 if __name__=='__main__':check()

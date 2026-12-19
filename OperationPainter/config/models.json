@@ -1008,10 +1008,17 @@
         "source": "Sotoa Skin"
       },
       {
-        "donor": "101",
-        "id": 138101001,
+        "donor": "003",
+        "id": 138003001,
         "label": "Narrative Skin III",
         "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "101",
+        "id": 138101001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
         "source": "I3 Skin"
       }
     ],
@@ -1893,10 +1900,17 @@
         "source": "Sotoa Skin"
       },
       {
-        "donor": "101",
-        "id": 137101001,
+        "donor": "003",
+        "id": 137003001,
         "label": "Narrative Skin III",
         "roman": "III",
+        "source": "Special Skin"
+      },
+      {
+        "donor": "101",
+        "id": 137101001,
+        "label": "Narrative Skin IV",
+        "roman": "IV",
         "source": "I3 Skin"
       }
     ],
